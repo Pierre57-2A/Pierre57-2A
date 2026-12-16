@@ -48,6 +48,34 @@ Je conçois des sites, des applications et des outils de gestion sur mesure, pui
     <td align="center"><img src="assets/icone-clipsync.webp" alt="" width="56"></td>
     <td><b><a href="https://github.com/Pierre57-2A/clipsync">ClipSync</a></b><br>Un presse-papiers partagé entre iPhone et Windows, chiffré de bout en bout. Le code est public.</td>
   </tr>
+  <tr>
+    <td align="center"><img src="assets/icone-grand-oral.webp" alt="" width="56"></td>
+    <td><b>Grand Oral</b> <img src="assets/badge-ia.svg" alt="IA intégrée" width="85" align="top"><br>90 minutes de préparation d'un oral en plein écran, sans distraction. Une IA rédige le plan, la fiche de révision et les questions du jury.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icone-garage.svg" alt="" width="56"></td>
+    <td><b>Garage</b> <img src="assets/badge-ia.svg" alt="IA intégrée" width="85" align="top"><br>Deux voitures, une seule porte. Une IA lit les plannings sur photo, et l'application dit qui se gare au fond.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icone-courses.webp" alt="" width="56"></td>
+    <td><b>Courses</b><br>Une liste de courses partagée, en temps réel et même hors ligne.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icone-vues-battle.svg" alt="" width="56"></td>
+    <td><b>Vues Battle</b><br>Un jeu : laquelle de ces deux vidéos YouTube a fait le plus de vues ?</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icone-extrai.svg" alt="" width="56"></td>
+    <td><b>ExtrAI</b><br>Ouvrir un fichier Illustrator dans le navigateur, isoler un élément et l'exporter.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icone-myperform.webp" alt="" width="56"></td>
+    <td><b><a href="https://github.com/Pierre57-2A/myperform">MyPerform</a></b><br>Une application mobile de consultation de factures, en Flutter. Projet de groupe au CESI, code public.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icone-annuaire.svg" alt="" width="56"></td>
+    <td><b><a href="https://github.com/Pierre57-2A/annuaire-api">Annuaire API</a></b><br>L'annuaire d'une entreprise : employés, services et sites, avec connexion et droits d'accès. Projet de formation, code public.</td>
+  </tr>
 </table>
 
 ### Des sites pour des clients et des entreprises
@@ -79,18 +107,10 @@ Je conçois des sites, des applications et des outils de gestion sur mesure, pui
   </tr>
 </table>
 
-### Mes projets personnels
-
-- **Grand Oral** <img src="assets/badge-ia.svg" alt="IA intégrée" width="85" align="top"> : 90 minutes de préparation en plein écran, sans distraction. Une IA rédige le plan, la fiche de révision et les questions du jury.
-- **Garage** <img src="assets/badge-ia.svg" alt="IA intégrée" width="85" align="top"> : deux voitures, une seule porte. Une IA lit les plannings sur photo, et l'application dit qui se gare au fond.
-- **Courses** : une liste de courses partagée, en temps réel et même hors ligne.
-- **Vues Battle** : laquelle de ces deux vidéos YouTube a fait le plus de vues ?
-- **ExtrAI** : ouvrir un fichier Illustrator dans le navigateur, isoler un élément et l'exporter.
-- **[ProjectHub](https://github.com/Pierre57-2A/ProjectHub)** : mes projets web et mobiles de formation, en code public.
-
 ## Parcours
 
 - **Depuis 2024** : entrepreneur individuel
+- **DESS, en 2028** : Science des données et intelligence artificielle (SDIA), Université du Québec en Outaouais (UQO), Gatineau, Canada. Double diplôme avec le CESI
 - **Bac+5, en cours** : Manager en Architecture et Applications Logicielles des Systèmes d'Information (MAALSI), CESI
 - **Bac+3** : Concepteur Développeur d'Applications (CDA), CESI
 - **Bac+2** : Développeur Informatique (DI), CESI
