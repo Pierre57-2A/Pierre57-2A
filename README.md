@@ -19,6 +19,8 @@ Je conçois des sites, des applications et des outils de gestion sur mesure, pui
 
 ## Ce que j'ai construit
 
+### Mes applications
+
 <table>
   <tr>
     <td width="88" align="center"><img src="assets/icone-cbd.webp" alt="" width="56"></td>
@@ -26,40 +28,83 @@ Je conçois des sites, des applications et des outils de gestion sur mesure, pui
   </tr>
   <tr>
     <td align="center"><img src="assets/icone-hi.webp" alt="" width="56"></td>
-    <td><b><a href="https://tryhi.app">Hi!</a></b><br>Apprendre l'anglais du A1 au C1, gratuitement et sans pub. Chaque erreur est expliquée, et les leçons marchent hors ligne. Dans le navigateur et sur Google Play.</td>
+    <td><b><a href="https://tryhi.app">Hi!</a></b> <img src="assets/badge-ia.svg" alt="IA intégrée" width="85" align="top"><br>Apprendre l'anglais du A1 au C1, gratuitement et sans pub. Une IA fait la conversation à voix haute, corrige les rédactions et réexamine les réponses refusées. Les leçons marchent hors ligne. Dans le navigateur et sur Google Play.</td>
   </tr>
   <tr>
     <td align="center"><img src="assets/icone-sentinelle.webp" alt="" width="56"></td>
-    <td><b><a href="https://www.spreder-it.com/securite-surveillance.html">Sentinelle</a></b><br>La surveillance de tous les projets que j'héberge. Elle les appelle chaque minute, comme un visiteur, et me prévient sur mon téléphone.</td>
+    <td><b><a href="https://www.spreder-it.com/securite-surveillance.html">Sentinelle</a></b> <img src="assets/badge-ia.svg" alt="IA intégrée" width="85" align="top"><br>Une application complexe de surveillance et de sécurité, conçue et développée sans sous-traitance.
+      <ul>
+        <li><b>Disponibilité</b> : chaque site, application, serveur et API est contrôlé toutes les minutes. Après deux minutes sans réponse, l'alerte arrive sur mon téléphone.</li>
+        <li><b>Intrusion</b> : chaque nuit, chaque fichier est comparé à sa version d'origine. Plus d'un million de contrôles par mois, sur un seul site.</li>
+        <li><b>Suivi</b> : disponibilité mesurée sur 90 jours, certificats HTTPS surveillés, rapport chaque mois.</li>
+        <li><b>IA</b> : un assistant répond à mes questions sur l'état des serveurs.</li>
+      </ul></td>
   </tr>
   <tr>
     <td align="center"><img src="assets/icone-orbite.svg" alt="" width="56"></td>
-    <td><b><a href="https://www.spreder-it.com/assistance-a-distance.html">Orbite</a></b><br>L'assistance à distance pour Windows et Mac. Moins de 300 Ko sur Windows, sans installation, et rien ne se fait sans l'accord de la personne.</td>
+    <td><b><a href="https://www.spreder-it.com/assistance-a-distance.html">Orbite</a></b> <img src="assets/badge-ia.svg" alt="IA intégrée" width="85" align="top"><br>L'assistance à distance pour Windows et Mac. Moins de 300 Ko sur Windows, sans installation, et rien ne se fait sans l'accord de la personne. Une IA peut lire l'écran pour aider au diagnostic ou faire une manipulation sous mes yeux, et un témoin le signale à chaque fois.</td>
   </tr>
   <tr>
     <td align="center"><img src="assets/icone-clipsync.webp" alt="" width="56"></td>
     <td><b><a href="https://github.com/Pierre57-2A/clipsync">ClipSync</a></b><br>Un presse-papiers partagé entre iPhone et Windows, chiffré de bout en bout. Le code est public.</td>
   </tr>
+</table>
+
+### Des sites pour des clients et des entreprises
+
+<table>
+  <tr>
+    <td width="88" align="center"><img src="assets/icone-azziz.webp" alt="" width="56"></td>
+    <td><b><a href="https://www.azzizakroumconseil.fr">Azziz Akroum Conseil</a></b><br>Le site d'un cabinet de formation et de conseil en droit social, avec un back-office sur mesure. Développement et hébergement.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icone-edith.webp" alt="" width="56"></td>
+    <td><b><a href="https://edithbabyspa.fr">Aux petits soins d'Edith</a></b><br>Le site d'un baby spa à Valmont. Reprise et correction d'un site WordPress existant, puis hébergement.</td>
+  </tr>
   <tr>
     <td align="center"><img src="assets/icone-creabyco.webp" alt="" width="56"></td>
     <td><b><a href="https://creabyco.com">CréabyCo</a></b><br>Le site d'un graphiste indépendant, avec un back-office pour gérer lui-même ses projets et ses articles.</td>
   </tr>
+  <tr>
+    <td align="center"><img src="assets/icone-yetee.webp" alt="" width="56"></td>
+    <td><b><a href="https://www.ye-tee.com">Ye-Tee</a></b><br>Une boutique PrestaShop de textile personnalisé : création du t-shirt en 3D, stocks, commandes et livraisons synchronisés automatiquement.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icone-guastacom.webp" alt="" width="56"></td>
+    <td><b><a href="https://www.guastacom.com">Guastacom</a></b><br>Le site d'une agence d'enseignes et de signalétique, sous WordPress avec un thème sur mesure.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icone-phitech.webp" alt="" width="56"></td>
+    <td><b><a href="https://www.phitech.fr">Phitech</a></b><br>Le site vitrine d'un spécialiste de l'accessibilité, en PHP.</td>
+  </tr>
 </table>
+
+### Mes projets personnels
+
+- **Grand Oral** <img src="assets/badge-ia.svg" alt="IA intégrée" width="85" align="top"> : 90 minutes de préparation en plein écran, sans distraction. Une IA rédige le plan, la fiche de révision et les questions du jury.
+- **Garage** <img src="assets/badge-ia.svg" alt="IA intégrée" width="85" align="top"> : deux voitures, une seule porte. Une IA lit les plannings sur photo, et l'application dit qui se gare au fond.
+- **Courses** : une liste de courses partagée, en temps réel et même hors ligne.
+- **Vues Battle** : laquelle de ces deux vidéos YouTube a fait le plus de vues ?
+- **ExtrAI** : ouvrir un fichier Illustrator dans le navigateur, isoler un élément et l'exporter.
+- **[ProjectHub](https://github.com/Pierre57-2A/ProjectHub)** : mes projets web et mobiles de formation, en code public.
 
 ## Parcours
 
-- **Depuis 2024**, entrepreneur individuel
-- **Master MAALSI** au CESI, en cours : architecture logicielle, CI/CD, tests et sécurité
-- **Bac+3** Concepteur Développeur d'Applications et **bac+2** Développeur Informatique, au CESI
-- **Bac** Systèmes Numériques, option réseaux
-- **Certifications Anthropic** Claude 101 et Claude Code 101
+- **Depuis 2024** : entrepreneur individuel
+- **Bac+5, en cours** : Manager en Architecture et Applications Logicielles des Systèmes d'Information (MAALSI), CESI
+- **Bac+3** : Concepteur Développeur d'Applications (CDA), CESI
+- **Bac+2** : Développeur Informatique (DI), CESI
+- **Bac** : Systèmes Numériques, option Réseaux Informatiques et Systèmes Communicants (RISC)
+- **Certifications Anthropic** : Claude 101 et Claude Code 101
 
 ## Mes outils
 
 | Pour | J'utilise |
 |:--|:--|
-| **Sites et API** | Node.js, Fastify, TypeScript, React |
-| **Applications** | PWA, Flutter, C# pour Windows, Swift pour Mac |
+| **Sites et API** | Node.js, Fastify, TypeScript, React, PHP |
+| **CMS et boutiques** | WordPress, PrestaShop |
+| **Applications** | PWA, Flutter, Electron, C# pour Windows, Swift pour Mac |
+| **IA** | Claude, intégré dans mes applications |
 | **Données** | MySQL, PostgreSQL, SQLite |
 | **Serveur** | Linux, Docker, nginx, GitHub Actions |
 
