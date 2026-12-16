@@ -58,7 +58,7 @@
     <td><b>Grand Oral</b> <img src="assets/badge-ia.svg" alt="IA intégrée" width="85" align="top"><br>90 minutes de préparation d'un oral en plein écran, sans distraction. Une IA rédige le plan, la fiche de révision et les questions du jury.</td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/icone-garage.svg" alt="" width="56"></td>
+    <td align="center"><img src="assets/icone-garage.webp" alt="" width="56"></td>
     <td><b>Garage</b> <img src="assets/badge-ia.svg" alt="IA intégrée" width="85" align="top"><br>Deux voitures, une seule porte. Une IA lit les plannings sur photo, et l'application dit qui se gare au fond.</td>
   </tr>
   <tr>
