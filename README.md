@@ -3,9 +3,18 @@
   <img src="assets/hero-clair.svg" alt="Pierre Spreder, entouré des icônes de ses applications" width="100%">
 </picture></a></p>
 
-Je code des sites, des applications et des outils de gestion sur mesure. Je les héberge et je les surveille aussi. Mon activité s'appelle **[Spreder's IT](https://www.spreder-it.com)**, et vous y parlez directement à celui qui écrit le code.
+<p align="center">
+  Je code des sites, des applications et des outils de gestion sur mesure, puis je les héberge et je les surveille.<br>
+  Avec <b><a href="https://www.spreder-it.com">Spreder's IT</a></b>, vous parlez directement à celui qui écrit le code.
+</p>
 
-[Demander un devis](https://www.spreder-it.com/contact.html) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/spreder-pierre) &nbsp;·&nbsp; [pierre@spreder-it.com](mailto:pierre@spreder-it.com)
+<p align="center">
+  <a href="https://www.spreder-it.com/contact.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-devis-sombre.svg"><img src="assets/btn-devis-clair.svg" alt="Demander un devis" height="46"></picture></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/spreder-pierre"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-sombre.svg"><img src="assets/btn-linkedin-clair.svg" alt="LinkedIn" height="46"></picture></a>
+  &nbsp;
+  <a href="mailto:pierre@spreder-it.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-mail-sombre.svg"><img src="assets/btn-mail-clair.svg" alt="M'écrire" height="46"></picture></a>
+</p>
 
 ## Ce que je fais
 
