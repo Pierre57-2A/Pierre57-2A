@@ -1,15 +1,11 @@
 <p><a href="https://www.spreder-it.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banniere-sombre.svg">
-  <img src="assets/banniere-clair.svg" alt="Pierre Spreder. Sites, applications, hébergement." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-sombre.svg">
+  <img src="assets/hero-clair.svg" alt="Pierre Spreder, entouré des icônes de ses applications" width="100%">
 </picture></a></p>
 
-Je conçois des sites, des applications et des outils de gestion sur mesure, puis je les héberge et je les surveille. C'est mon métier avec **[Spreder's IT](https://www.spreder-it.com)**, en Moselle. Un projet n'a qu'un interlocuteur : celui qui répond à l'e-mail est celui qui écrit le code.
+Je code des sites, des applications et des outils de gestion sur mesure. Je les héberge et je les surveille aussi. Mon activité s'appelle **[Spreder's IT](https://www.spreder-it.com)**, et vous y parlez directement à celui qui écrit le code.
 
-<p>
-  <a href="https://www.spreder-it.com/contact.html"><img src="assets/bouton-devis.svg" alt="Demander un devis" height="42"></a>
-  <a href="https://www.spreder-it.com"><img src="assets/bouton-site.svg" alt="spreder-it.com" height="42"></a>
-  <a href="https://www.linkedin.com/in/spreder-pierre"><img src="assets/bouton-linkedin.svg" alt="LinkedIn" height="42"></a>
-</p>
+[Demander un devis](https://www.spreder-it.com/contact.html) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/spreder-pierre) &nbsp;·&nbsp; [pierre@spreder-it.com](mailto:pierre@spreder-it.com)
 
 ## Ce que je fais
 
